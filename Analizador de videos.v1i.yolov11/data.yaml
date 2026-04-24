@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 6
+names: ['- collaborate with your team on computer vision projects', '- understand and search unstructured image data', '------------------------------', 'Laptop - vdataset marcoss-workspace-hm0li', 'Roboflow is an end-to-end computer vision platform that helps you', 'ui - vdataset marcoss-workspace-hm0li']
+
+roboflow:
+  workspace: marcoss-workspace-hm0li
+  project: analizador-de-videos
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/marcoss-workspace-hm0li/analizador-de-videos/dataset/1

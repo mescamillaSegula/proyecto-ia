@@ -1,0 +1,25 @@
+# Videos
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Pesos de modelos
+*.pt
+*.bin
+*.onnx
+
+# Cache de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Cache de Hugging Face
+.cache/
+
+# Entornos virtuales
+.env
+venv/
+
+# VS Code
+.vscode/
